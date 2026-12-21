@@ -1,0 +1,10 @@
+*.pbix
+*.pbit
+.env*
+.databrickscfg
+*.pem
+*.key
+__pycache__/
+.venv/
+RAW DATA/
+New Notebook*.ipynb
